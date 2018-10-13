@@ -1,7 +1,7 @@
 ## Use case diagram:
 
-![Use case diagram](https://imgur.com/a/OeYuyly)
+![Use case diagram](https://i.imgur.com/EdhXt2o.png)
 
 ## Class diagram
 
-![Class diagram](https://imgur.com/a/NOUGlJ5)
+![Class diagram](https://i.imgur.com/rSOnoBA.png)
