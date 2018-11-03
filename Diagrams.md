@@ -4,4 +4,4 @@
 
 ## Class diagram
 
-![Class diagram](https://i.imgur.com/rSOnoBA.png)
+![Class diagram](https://raw.githubusercontent.com/FilipMik/Java-Music-Library/master/Documents/Music-Library-class-diagram.png)
