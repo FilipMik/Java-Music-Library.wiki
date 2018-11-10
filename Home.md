@@ -10,21 +10,21 @@ Evaluation submitted: Fri 30.11.2018 23:59
 
 ## Project Requirements:
 * Implement Facade layer interfaces and implementations.
-    Everything that should happen in the system must be available through these interfaces (create entities, deleting them etc);
-    You must have at least 2 non-trivial business functions on Service Layer (the example project contains several of them). 
-    ervice layer is not always just a place to delegate to DAO;
+  * Everything that should happen in the system must be available through these interfaces (create entities, deleting them etc);
+  * You must have at least 2 non-trivial business functions on Service Layer (the example project contains several of them). 
+  * ervice layer is not always just a place to delegate to DAO;
 
 * Other points about the Facade and Service layers:
-    All the classes must be wired via dependency injection. Your service objects should obtain an instance of the EntityManager that way;
-    All the facade interfaces must not reference entities, but Transfer Objects only;
-    All service interfaces must reference only entities, not Data Transfer Objects;
-    You can use Dozer framework to map entity instances to transfer objects. The mapping may be done on Facade Layer;
-    Facade layer is used to drive transactions;
+  * All the classes must be wired via dependency injection. Your service objects should obtain an instance of the EntityManager that way;
+  * All the facade interfaces must not reference entities, but Transfer Objects only;
+  * All service interfaces must reference only entities, not Data Transfer Objects;
+  * You can use Dozer framework to map entity instances to transfer objects. The mapping may be done on Facade Layer;
+  * Facade layer is used to drive transactions;
 
 * Change layout of your project to Multimodule Maven project (tutorial here http://maven.apache.org/guides/getting-started/index.html) Your project should have 3 separate modules:
-    DAO layer
-    Service Layer and Facade Layer implementation
-    API layer - just DTOs and facade interfaces!
+  * DAO layer
+  * Service Layer and Facade Layer implementation
+  * API layer - just DTOs and facade interfaces!
 
 * Facade layer will use Service layer and Service layer will use DAO layer;
 * Make sure that DataAccessException or its subclass is thrown in case of any exception on a the DAO layer;
