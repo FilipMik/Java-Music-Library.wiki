@@ -12,7 +12,7 @@ Evaluation submitted: Fri 30.11.2018 23:59
 * Implement Facade layer interfaces and implementations.
   * Everything that should happen in the system must be available through these interfaces (create entities, deleting them etc);
   * You must have at least 2 non-trivial business functions on Service Layer (the example project contains several of them). 
-  * ervice layer is not always just a place to delegate to DAO;
+  * Service layer is not always just a place to delegate to DAO;
 
 * Other points about the Facade and Service layers:
   * All the classes must be wired via dependency injection. Your service objects should obtain an instance of the EntityManager that way;
