@@ -54,10 +54,10 @@ minimally -1 point for each of the unmet project requirements;
 
 ### Filip:
 - Add missing service functions
-- Song facade
-- User facade
+- Song facade impl
+- User facade impl
 
 ### Peter:
-- Playlist facade
-- Artist facade
-- Album facade
+- Playlist facade impl
+- Artist facade impl
+- Album facade impl
