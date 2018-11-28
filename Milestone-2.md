@@ -37,3 +37,27 @@ minimally -1 point for each of the unmet project requirements;
 
 ## Note:
 * You will also get up to maximum 5 points based on the quality of the review that was submitted. So in this milestone, max you can get 15 points (10 your project evaluated  + 5 project review written)
+
+***
+
+## Remaining work distribution Milestone 2:
+
+### Jan:
+- Simple facade tests
+- Artist Service tests
+- Album Service tests
+
+### Klara:
+- Song service tests
+- User service tests
+- Playlist service tests
+
+### Filip:
+- Add missing service functions
+- Song facade
+- User facade
+
+### Peter:
+- Playlist facade
+- Artist facade
+- Album facade
